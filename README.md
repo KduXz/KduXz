@@ -1,22 +1,33 @@
 # Carlos Alves
 
-**Qualidade, processos e produtos internos**
+**Desenvolvimento Full Stack com foco em banco de dados e sistemas empresariais**
 
-Transformo procedimentos e planilhas em ferramentas que a equipe usa todos os dias.
+Estudante de Engenharia da Computação, com curso técnico em Desenvolvimento de Sistemas.
+
+Trabalho como Analista de Qualidade na área de gestão de resultados. Confiro se a operação segue o processo definido e crio ferramentas internas que facilitam o trabalho da equipe. É daí que vem o meu interesse por sistemas de empresa: vejo de perto onde a planilha deixa de dar conta.
+
+## Projeto em destaque
 
 <a href="https://aurora-demonstracao.pages.dev"><img src="aurora.png" alt="Aurora: comitê de resultados com indicadores, metas e comparação com o mês anterior"></a>
 
 ### [Aurora · plataforma de qualidade e processos](https://github.com/KduXz/aurora)
 
-Indicadores, comitê mensal, fluxos de decisão, tarefas, escala, ramais, conversas e planilhas ligadas aos registros, em um lugar só. Banco próprio, somente leitura, com 13 meses de dados fictícios.
+Indicadores, fluxos de decisão, tarefas, escala e planilhas em um lugar só. A empresa e os dados são fictícios.
 
-[Abrir a demonstração](https://aurora-demonstracao.pages.dev) · entra sem senha, como equipe ou como diretoria
+- **Banco:** SQL, consultas com `JOIN`, CTE e funções de janela, [decisões e medições documentadas](https://github.com/KduXz/aurora/blob/main/docs/banco.md).
+- **Serviço:** API somente leitura, com lista fechada de módulos e consultas parametrizadas.
+- **Qualidade:** testes automáticos a cada envio.
 
-## O que faço
+[Abrir a demonstração](https://aurora-demonstracao.pages.dev) · entra sem senha
 
-- **Processos:** levantamento da rotina, regras, exceções, responsáveis e padronização de cadastros.
-- **Indicadores:** definição escrita, conferência com a planilha original e correção pela regra.
-- **Produtos internos:** desenho de telas, permissões por perfil, critérios de aceite, testes e implantação em paralelo.
+## Tecnologias que uso
+
+| | |
+|---|---|
+| **Front-end** | HTML, CSS, JavaScript |
+| **Banco de dados** | SQL, PostgreSQL, SQLite |
+| **Ferramentas** | Git, GitHub, GitHub Actions |
+| **Negócio** | Análise de processos, indicadores, Excel |
 
 ## Como trabalho
 
@@ -24,8 +35,12 @@ Indicadores, comitê mensal, fluxos de decisão, tarefas, escala, ramais, conver
 2. Construo em partes pequenas, com o processo anterior funcionando ao lado.
 3. Só desligo a planilha quando os números coincidem.
 
-Desenvolvo com apoio de IA e respondo pelas regras, pelos testes e pelo resultado. A demonstração usa empresa e dados fictícios.
+Uso IA para programar e respondo pelas regras, pelos testes e pelo resultado.
+
+## Contato
+
+Aberto a oportunidades em desenvolvimento web e banco de dados: [LinkedIn](https://www.linkedin.com/in/carlos-alves-3b13b331b/)
 
 ---
 
-**In English.** I work with quality, processes and internal products, turning procedures and spreadsheets into tools teams use every day. The demo is in Portuguese, with a fictional company and synthetic data.
+**In English.** Computer Engineering student working as a quality analyst. I build internal tools and focus on databases and business systems. The demo is in Portuguese, with a fictional company and synthetic data.
