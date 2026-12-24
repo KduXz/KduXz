@@ -21,8 +21,6 @@ Transformo procedimentos e planilhas em ferramentas que a equipe usa todos os di
 </tr>
 </table>
 
-Os [estudos de caso](https://github.com/KduXz/estudos-de-caso) contam três projetos internos: plataforma de operações, diretório corporativo e treinamento com simulação.
-
 ## O que faço
 
 - **Processos:** levantamento da rotina, regras, exceções, responsáveis e padronização de cadastros.
