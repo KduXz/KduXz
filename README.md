@@ -6,6 +6,14 @@ Transformo procedimentos e planilhas em ferramentas que a equipe usa todos os di
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://aurora-demonstracao.pages.dev"><img src="aurora.png" alt="Aurora: comitê de resultados com indicadores, metas e comparação com o mês anterior"></a>
+<h3><a href="https://github.com/KduXz/aurora">Aurora · plataforma de qualidade e processos</a></h3>
+<p>Indicadores, comitê mensal, fluxos de decisão, tarefas, escala, ramais, conversas e planilhas ligadas aos registros, em um lugar só. Banco próprio, somente leitura, com 13 meses de dados fictícios.</p>
+<p><a href="https://aurora-demonstracao.pages.dev">Abrir a demonstração</a> · entra sem senha, como equipe ou como diretoria</p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/KduXz/guia-de-processos"><img src="guia.png" alt="Guia que conduz um processo com uma pergunta por vez"></a>
 <h3><a href="https://github.com/KduXz/guia-de-processos">Guia de processos</a></h3>
